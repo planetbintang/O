@@ -1,9 +1,1 @@
-{
-  "format": "planetbintang-kata-ieje/1",
-  "kata": "oblik",
-  "huruf_pertama": "o",
-  "huruf_kedua": "b",
-  "bahasa": "Indonesia",
-  "sumber": "KBBI v6.1.0 wordlist",
-  "status_definisi": "perlu-verifikasi-entri-resmi"
-}
+{"kata":"oblik","bahasa":"id","sumber":"KBBI v6.1.0 wordlist"}
